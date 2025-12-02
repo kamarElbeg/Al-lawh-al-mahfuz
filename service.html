@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Al-Lawh Al-Mahfuz</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <!-- ///////top-bar/////// -->
+    <div class="top-bar border-bottom py-3">
+      <div class="container">
+        <div class="row align-items-center text-center text-md-start">
+          <div
+            class="col-md-6 mb-2 mb-md-0 d-flex justify-content-center justify-content-md-start align-items-center flex-wrap gap-2"
+          >
+            <span
+              ><i class="bi bi-telephone fs-5 text-secondary opacity-90"></i>
+              <small class="text-secondary">+000123456789</small></span
+            >
+            <div class="vr d-none d-sm-inline"></div>
+            <span
+              ><i class="bi bi-envelope fs-5 text-secondary opacity-90"></i
+              ><small class="text-secondary ms-1"> ummah@gmail.com</small>
+            </span>
+          </div>
+
+          <div
+            class="col-md-6 d-flex justify-content-center justify-content-md-end align-items-center flex-wrap gap-3"
+          >
+            <a
+              href="./login.html"
+              class="text-secondary text-decoration-none small"
+              >Login</a
+            >
+            <div class="vr d-none d-sm-inline"></div>
+            <a
+              href="./sign-up.html"
+              class="text-secondary text-decoration-none small"
+              >Sign up</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- //////////////////// -->
+
+   <!-- ///////navbar/////// -->
+
+    <nav class="navbar navbar-expand-lg shadow-sm bg-white text-center">
+      <div class="container">
+        <a class="navbar-brand" href="./index.html">
+          <img
+            src="./images/logo.png"
+            class="img-fluid"
+            alt=""
+            style="width: 100px; height: auto"
+          />
+        </a>
+
+        <div class="collapse navbar-collapse d-none d-lg-flex">
+          <ul class="navbar-nav" style="margin-left: 350px">
+            <li class="nav-item">
+              <a
+                class="nav-link fw-semibold text-secondary ms-5"
+                href="./index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link fw-semibold text-secondary ms-5"
+                href="./about-us.html"
+                >About</a
+              >
+            </li>
+            <li class="nav-item dropdown mx-3">
+              <a
+                class="nav-link dropdown-toggle text-secondary fw-semibold ms-5"
+                href="#"
+                role="button"
+              >
+                Service
+              </a>
+              <ul class="custom-dropdown text-start">
+                <li>
+                  <a class="dropdown-item" href="./service.html">Service</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./service-single.html"
+                    >Service Single</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a
+                class="nav-link fw-semibold text-secondary ms-5"
+                href="./contact.html"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <button
+          class="navbar-toggler navbtn d-lg-none"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasMenu"
+          aria-controls="offcanvasMenu"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+    </nav>
+
+    <div
+      class="offcanvas offcanvas-start w-50"
+      tabindex="-1"
+      id="offcanvasMenu"
+      aria-labelledby="offcanvasMenuLabel"
+    >
+      <div class="offcanvas-body">
+        <ul class="navbar-nav text-dark">
+          <li class="nav-item">
+            <a class="nav-link fw-semibold text-secondary" href="./index.html"
+              >Home</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link fw-semibold text-secondary"
+              href="./about-us.html"
+              >About</a
+            >
+          </li>
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle text-secondary fw-semibold"
+              href="#"
+              role="button"
+            >
+              Service
+            </a>
+            <ul class="custom-dropdown">
+              <li>
+                <a class="dropdown-item text-start" href="./service.html"
+                  >Service</a
+                >
+              </li>
+              <li>
+                <a class="dropdown-item text-start" href="./service-single.html"
+                  >Service Single</a
+                >
+              </li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link fw-semibold text-secondary" href="./contact.html"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ///////////////////////// -->
+    <!--/////////BANNER///////////// -->
+
+    <div
+      class="container-fluid text-center align-items-center justify-content-center d-flex"
+      style="height: 25rem; background: var(--linergredient)"
+    >
+      <div class="row">
+        <div class="col-12">
+          <h1 class="fs-1 my-3 fw-bold" style="color: var(--dark-blue)">
+            Service
+          </h1>
+        </div>
+        <div class="col-12">
+          <p style="color: var(--info-color)" class="fs-5 mt-3">
+            <a
+              href="./index.html"
+              class="text-decoration-none"
+              style="color: var(--dark-blue)"
+              >Home</a
+            >
+            <span style="color: var(--dark-blue)">/</span>
+            Service
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ////////////////////what we offer////////////////////// -->
+
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mt-5">
+          <p class="display-md-4 fw-semibold" style="color: var(--info-color)">
+            What We offer
+          </p>
+          <h1 class="mt-3 fw-bold" style="color: var(--dark-blue)">
+            Our Populer Services
+          </h1>
+        </div>
+      </div>
+
+      <div class="row justify-content-center mt-5 py-2">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card rounded-0 border-0 shadow-sm">
+            <img
+              src="./images/ser22.png"
+              alt="Quran Memorization"
+              class="card-img-top"
+            />
+            <div class="car-body p-3">
+              <a
+                href="./service-single.html"
+                class="h3 text-hover text-decoration-none fw-bold"
+                style="color: var(--dark-blue)"
+              >
+                Quran Memorization
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card rounded-0 border-0 shadow-sm">
+            <img
+              src="./images/ser23.png"
+              alt="Quran Memorization"
+              class="card-img-top"
+            />
+            <div class="car-body p-3">
+              <a
+                href="./service-single.html"
+                class="h3 text-hover text-decoration-none fw-bold"
+                style="color: var(--dark-blue)"
+              >
+                Special Child Care
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card rounded-0 border-0 shadow-sm">
+            <img
+              src="./images/ser24.png"
+              alt="Quran Memorization"
+              class="card-img-top"
+            />
+            <div class="car-body p-3">
+              <a
+                href="./service-single.html"
+                class="h3 text-hover text-decoration-none fw-bold"
+                style="color: var(--dark-blue)"
+              >
+                Mosque Development
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card rounded-0 border-0 shadow-sm">
+            <img
+              src="./images/ser25.png"
+              alt="Matrimonial"
+              class="card-img-top"
+            />
+            <div class="car-body p-3">
+              <a
+                href="./service-single.html"
+                class="h3 text-hover text-decoration-none fw-bold"
+                style="color: var(--dark-blue)"
+              >
+                Matrimonial
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card rounded-0 border-0 shadow-sm">
+            <img
+              src="./images/ser26.png"
+              alt="Matrimonial"
+              class="card-img-top"
+            />
+            <div class="car-body p-3">
+              <a
+                href="./service-single.html"
+                class="h3 text-hover text-decoration-none fw-bold"
+                style="color: var(--dark-blue)"
+              >
+                Funerals
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card rounded-0 border-0 shadow-sm">
+            <img
+              src="./images/img27.png"
+              alt="Help Poor"
+              class="card-img-top"
+            />
+            <div class="car-body p-3">
+              <a
+                href="./service-single.html"
+                class="h3 text-hover text-decoration-none fw-bold"
+                style="color: var(--dark-blue)"
+              >
+                Help Poor
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- /////////footer///////////// -->
+
+     <footer class="pt-5 bg-light">
+      <div class="container pt-5 mt-5">
+        <div class="row gy-4 mt-2">
+          <div class="col-12 col-md-6 col-lg-4">
+            <img src="./images/logo.png" style="width: 150px" alt="" />
+
+            <h5
+              class="mt-2 w-75 ms-2 fw-normal"
+              style="color: var(--mine-secondary)"
+            >
+              Build and Earn with your online store with lots of cool and
+              exclusive wpo-features
+            </h5>
+
+            <div
+              class="fs-4 mt-5"
+              style="display: flex; justify-content: space-around; width: 200px"
+            >
+              <a href="#"
+                ><i class="bi bi-instagram" style="color: var(--info-color)"></i
+              ></a>
+              <a href="#">
+                <i class="bi bi-facebook" style="color: var(--info-color)"></i
+              ></a>
+              <a href="#">
+                <i class="bi bi-twitter" style="color: var(--info-color)"></i
+              ></a>
+              <a href="#">
+                <i class="bi bi-google" style="color: var(--info-color)"></i
+              ></a>
+            </div>
+          </div>
+
+          <div
+            class="col-12 col-md-6 col-lg-2 mt-5"
+            style="color: var(--mine-secondary)"
+          >
+            <h5 class="fs-4 fw-bold">Service</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="text-decoration-none text-dark"
+                  >Islamic School</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-decoration-none text-dark"
+                  >Our Causes</a
+                >
+              </li>
+              <li>
+                <a href="./service.html" class="text-decoration-none text-dark"
+                  >Our Service</a
+                >
+              </li>
+              <li>
+                <a href="./contact.html" class="text-decoration-none text-dark"
+                  >Contact Us</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-decoration-none text-dark">Our Event</a>
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="col-12 col-md-6 col-lg-2 mt-5"
+            style="color: var(--mine-secondary)"
+          >
+            <h5 class="fs-4 fw-bold">Useful Links</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a href="./about-us.html" class="text-decoration-none text-dark">About Us</a>
+              </li>
+              <li>
+                <a href="./service.html" class="text-decoration-none text-dark">Services</a>
+              </li>
+              <li>
+                <a href="#" class="text-decoration-none text-dark">Semester</a>
+              </li>
+              <li>
+                <a href="#Prayer" class="text-decoration-none text-dark"
+                  >Prayer Times</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="col-12 col-md-6 col-lg-2 mt-5"
+            style="color: var(--mine-secondary)"
+          >
+            <h5 class="fs-4 fw-bold">Contact</h5>
+            <p>online store with lots of cool and exclusive wpo-features</p>
+            <p>
+              <i class="bi bi-geo-alt me-2"></i>28 Street, New York City, USA
+            </p>
+            <p><i class="bi bi-telephone me-2"></i>+000123456789</p>
+            <p><i class="bi bi-envelope me-2"></i>ummah@gmail.com</p>
+          </div>
+          <div class="row">
+            <div class="col-12 text-center">
+              <hr />
+              <small> &copy; 2021 Ummah. All rights reserved </small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("scroll", function () {
+        const navbar = document.querySelector(".navbar");
+        const topbar = document.querySelector(".top-bar");
+        if (window.scrollY > topbar.offsetHeight) {
+          navbar.classList.add("fixed-top");
+        } else {
+          navbar.classList.remove("fixed-top");
+        }
+      });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
